@@ -1,0 +1,6 @@
+id=oplus_vrr_120hz
+name=Oplus VRR 120Hz Lock
+version=v1.0
+versionCode=1
+author=Codex
+description=Disables ColorOS touch-idle refresh-rate downgrade (touch_idle=false, touch_frame_change=false) via early-boot bind-mount of oplus_vrr_config.json, and applies the global 120Hz vote (service call oplusscreenmode 4 i32 1 i32 3) at boot. Original config is backed up, never modified in place.

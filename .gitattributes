@@ -1,0 +1,8 @@
+# The boot scripts MUST stay LF-only: a CRLF shebang makes KernelSU
+# execute them fail silently, which is the classic "module does nothing" bug.
+*.sh text eol=lf
+module.prop text eol=lf
+*.json text eol=lf
+README.md text eol=lf
+LICENSE text eol=lf
+*.zip binary

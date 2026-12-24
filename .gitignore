@@ -1,0 +1,10 @@
+# Never commit credentials
+.gh_token
+*.token
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+*~
